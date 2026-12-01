@@ -3,27 +3,22 @@ import { MemoryRouter } from 'react-router-dom';
 import { describe, expect, it, vi } from 'vitest';
 import Pages from './Pages';
 
-vi.mock('../components/header/Header', () => ({
-  Header: () => <header>Application header</header>,
+vi.mock('../components/header', () => ({
+  default: () => <header>Application header</header>,
 }));
 
 vi.mock('./Home', () => ({
   default: () => <main>Home page</main>,
 }));
 
-vi.mock('./Construction', () => ({
-  default: () => <main>Construction page</main>,
-}));
-
-vi.mock('./Ship', () => ({
-  default: () => <main>Ship page</main>,
+vi.mock('./Test', () => ({
+  default: () => <main>Test page</main>,
 }));
 
 describe('Pages', () => {
   it.each([
     ['/', 'Home page'],
-    ['/construction', 'Construction page'],
-    ['/ship', 'Ship page'],
+    ['/test', 'Test page'],
   ])('renders %s at its configured route', (path, pageName) => {
     render(
       <MemoryRouter initialEntries={[path]}>

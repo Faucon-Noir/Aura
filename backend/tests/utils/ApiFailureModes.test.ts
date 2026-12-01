@@ -9,8 +9,7 @@ import request from "supertest";
 import { RegisterRoutes } from "../../src/routes";
 
 const helloHandlers = {
-  getHello: jest.fn(async () => ({ message: "ok", lang: "en" })),
-  getLanguage: jest.fn(async () => "en"),
+  getHello: jest.fn(async () => ({ message: "ok" })),
   postHello: jest.fn(async () => undefined),
   putHello: jest.fn(async () => undefined),
   patchHello: jest.fn(async () => undefined),
@@ -22,9 +21,6 @@ jest.mock("../../src/controllers/HelloController", () => ({
   HelloController: class {
     public async getHello() {
       return helloHandlers.getHello();
-    }
-    public async getLanguage() {
-      return helloHandlers.getLanguage();
     }
     public async postHello() {
       return helloHandlers.postHello();
@@ -54,8 +50,7 @@ describe("API failure modes", () => {
   beforeEach(() => {
     Object.values(helloHandlers).forEach((fn) => fn.mockReset());
 
-    helloHandlers.getHello.mockResolvedValue({ message: "ok", lang: "en" });
-    helloHandlers.getLanguage.mockResolvedValue("en");
+    helloHandlers.getHello.mockResolvedValue({ message: "ok" });
     helloHandlers.postHello.mockResolvedValue(undefined);
     helloHandlers.putHello.mockResolvedValue(undefined);
     helloHandlers.patchHello.mockResolvedValue(undefined);

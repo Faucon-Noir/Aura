@@ -1,17 +1,8 @@
 {
   "title": "Aura",
   "header": {
-    "construction": "Construction",
     "home": "Home",
-    "ship": "Ship",
-    "mission": "Mission",
-    "test": "Test",
-    "stats": "Statistics",
-    "sse": {
-      "connecting": "Live updates connecting",
-      "connected": "Live updates connected",
-      "disconnected": "Live updates disconnected"
-    }
+    "test": "Test"
   },
   "components": {
     "error": {

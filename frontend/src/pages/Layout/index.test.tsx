@@ -3,8 +3,8 @@ import { MemoryRouter, Route, Routes } from 'react-router-dom';
 import { describe, expect, it, vi } from 'vitest';
 import Layout from '.';
 
-vi.mock('../../components/header/Header', () => ({
-  Header: () => <header>Application header</header>,
+vi.mock('../../components/header', () => ({
+  default: () => <header>Application header</header>,
 }));
 
 describe('Layout', () => {

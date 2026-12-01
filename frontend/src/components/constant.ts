@@ -7,6 +7,5 @@ export const navItem: NavItemType[] = [
 ];
 
 export const lang = [
-  { lang: "FR", link: "fr" },
   { lang: "EN", link: "en" },
 ];

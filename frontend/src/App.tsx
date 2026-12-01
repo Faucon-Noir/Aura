@@ -14,7 +14,7 @@ function App() {
         console.error("API error:", err);
       });
     document.title = t("title");
-  }, []);
+  }, [t]);
 
   return (
     <Pages />

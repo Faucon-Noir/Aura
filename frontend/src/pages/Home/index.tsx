@@ -6,7 +6,7 @@ const HomePage: React.FC = () => {
 
   useEffect(() => {
     document.title = t("title");
-  }, []);
+  }, [t]);
 
   return (
     <>

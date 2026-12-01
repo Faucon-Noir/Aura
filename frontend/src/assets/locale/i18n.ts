@@ -17,7 +17,7 @@ const resources = {
 	// },
 };
 
-i18next
+void i18next
 	.use(Backend)
 	// .use(LanguageDetector)
 	.use(initReactI18next)

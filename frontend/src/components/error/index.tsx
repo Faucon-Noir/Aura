@@ -37,14 +37,14 @@ const ErrorComponent = ({ error }: { error?: unknown }) => {
     if (isAxiosError<unknown>(error)) {
         status = error.response?.status ?? 500;
         message = getMessage(error.response?.data);
-        statusText = error.response?.statusText;
+        statusText = getMessage(error.response?.statusText);
     } else if (isRouteErrorResponse(error)) {
         status = error.status;
         message = getMessage(error.data);
-        statusText = error.statusText;
+        statusText = getMessage(error.statusText);
     } else if (error instanceof Response) {
         status = error.status;
-        statusText = error.statusText;
+        statusText = getMessage(error.statusText);
     } else if (typeof error === "object" && error !== null) {
         if ("status" in error && typeof error.status === "number") {
             status = error.status;
@@ -57,7 +57,7 @@ const ErrorComponent = ({ error }: { error?: unknown }) => {
     return (
         <div role="alert">
             <h1>{status}</h1>
-            <p>{message ?? statusMessages[status] ?? (statusText || "An unexpected error occurred")}</p>
+            <p>{message ?? statusMessages[status] ?? statusText ?? "An unexpected error occurred"}</p>
         </div>
     )
 }

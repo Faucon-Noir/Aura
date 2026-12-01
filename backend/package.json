@@ -13,8 +13,7 @@
 		"test:html": "pnpm run test && pnpm run open:test-report",
 		"test:watch": "jest --config ./jest.config.cjs --watch",
 		"tsoa:gen": "tsx ./src/scripts/preTsoaGen.ts && tsoa spec && echo ✅ tsoa spec generated && tsoa routes && echo ✅ tsoa routes generated && pnpm --dir ../frontend run client:gen",
-		"tsoa:gen:backend": "tsx ./src/scripts/preTsoaGen.ts && tsoa spec && tsoa routes",
-		"gen:types": "tsx ./src/scripts/generateJixxedTypes.ts"
+		"tsoa:gen:backend": "tsx ./src/scripts/preTsoaGen.ts && tsoa spec && tsoa routes"
 	},
 	"dependencies": {
 		"cors": "^2.8.6",
