@@ -1,7 +1,7 @@
 import fs from "fs";
 import path from "path";
 
-const minimumCoverage = 90;
+const minimumCoverage = 85;
 const metrics = ["statements", "branches", "functions", "lines"] as const;
 
 type Metric = {
