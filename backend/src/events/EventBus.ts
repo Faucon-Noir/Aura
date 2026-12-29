@@ -21,7 +21,7 @@ export class EventBus {
   }
 
   onAuraEvent(listener: EventListener, signal?: AbortSignal): () => void {
-    if (signal?.aborted) return () => {};
+    if (signal?.aborted) return () => { };
     const handler = (event: AuraEvent) => listener(event);
     const subscriptions = this.subscriptions.get(listener) ?? new Set<() => void>();
     const unsubscribe = () => {
