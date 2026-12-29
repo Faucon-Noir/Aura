@@ -12,5 +12,8 @@
 		"ci:frontend": "pnpm --filter aura run test:report && pnpm --filter aura run build",
 		"client:gen": "pnpm --filter aura run client:gen",
 		"tsoa:gen": "pnpm --filter aura-backend run tsoa:gen"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.6.12"
 	}
 }
