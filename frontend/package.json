@@ -12,7 +12,7 @@
 		"open:test-report": "vite preview --outDir test-report --open",
 		"test:html": "pnpm run test:report && pnpm run open:test-report",
 		"format": "prettier --write .",
-		"client:gen": "openapi-generator-cli generate -i ../backend/src/swagger.json -g typescript-axios -o ./src/api > .log 2>&1 && echo ✅ Client Api generated"
+		"client:gen": "openapi-generator-cli generate -i ../backend/src/swagger.json -g typescript-axios -o ./src/api > .log 2>&1"
 	},
 	"dependencies": {
 		"@emotion/react": "^11.14.0",

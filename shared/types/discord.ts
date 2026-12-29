@@ -22,8 +22,24 @@ export interface CommandInfo {
     pluginId: string;
 }
 
+export interface DiscordCommandInteraction {
+    userId: string;
+    guildId: string | null;
+    reply(content: string): Promise<void>;
+}
+
+export interface DiscordCommand extends CommandInfo {
+    execute(interaction: DiscordCommandInteraction): Promise<void>;
+}
+
+export interface DiscordCommandSignal {
+    readonly aborted: boolean;
+    addEventListener(type: 'abort', listener: () => void, options?: { once: boolean }): void;
+    removeEventListener(type: 'abort', listener: () => void): void;
+}
+
 export interface DiscordProviderOperations {
-    registerCommand(command: CommandInfo): Promise<void>;
+    registerCommand(command: DiscordCommand, signal: DiscordCommandSignal): Promise<void>;
     unregisterPluginCommands(pluginId: string): Promise<void>;
     listCommands(): Promise<CommandInfo[]>;
     listGuilds(): Promise<GuildSummary[]>;

@@ -2,10 +2,10 @@
 
 ## MVP
 
-- [ ] [US-01](./docs/aura.md#tasks-us-01)  
-- [ ] [US-02](./docs/aura.md#us-02--core-aura-niveau-1-eventbus-providerregistry-multi-modules-et-runtimestate-agnostiques)  
-- [ ] [US-03](./docs/aura.md#us-03--module-intermédiaire-discord-niveau-2--déconnectable-et-remplaçable)  
-- [ ] [US-05](./docs/aura.md#us-05--service-sse-sseservice-et-contrôleur-de-flux-temps-réel)  
+- [x] [US-01](./docs/aura.md#tasks-us-01)  
+- [x] [US-02](./docs/aura.md#us-02--core-aura-niveau-1-eventbus-providerregistry-multi-modules-et-runtimestate-agnostiques)  
+- [x] [US-03](./docs/aura.md#us-03--module-intermédiaire-discord-niveau-2--déconnectable-et-remplaçable)  
+- [x] [US-05](./docs/aura.md#us-05--service-sse-sseservice-et-contrôleur-de-flux-temps-réel)  
 
 ## V1
 

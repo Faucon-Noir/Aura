@@ -10,7 +10,7 @@
 		"sourceMap": true,
 		"esModuleInterop": true,
 		"resolveJsonModule": true,
-		"types": ["node"],
+		"types": ["node", "jest"],
 		"noUnusedLocals": true,
 		"noUnusedParameters": true,
 		"noImplicitAny": true
