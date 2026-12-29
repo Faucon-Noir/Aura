@@ -5,20 +5,16 @@ import Pages from "./pages/Pages";
 import { helloApi } from "./utils/api";
 
 function App() {
-  const { t } = useTranslation("common");
+	const { t } = useTranslation("common");
 
-  useEffect(() => {
-    helloApi
-      .getHello()
-      .catch((err) => {
-        console.error("API error:", err);
-      });
-    document.title = t("title");
-  }, [t]);
+	useEffect(() => {
+		helloApi.getHello().catch((err) => {
+			console.error("API error:", err);
+		});
+		document.title = t("title");
+	}, [t]);
 
-  return (
-    <Pages />
-  );
+	return <Pages />;
 }
 
 export default App;

@@ -1,17 +1,16 @@
+import { AuraEventType, getErrorMessage } from "aura-shared";
+import cors from "cors";
+import dotenv from "dotenv";
 import express from "express";
 import fs from "fs";
 import path from "path";
-import cors from "cors";
-import dotenv from "dotenv";
 import swaggerUi from "swagger-ui-express";
-import { AuraEventType, getErrorMessage } from "aura-shared";
-import { coreEvents } from "./events/coreEvents";
 import { ProviderRegistry } from "./core/ProviderRegistry";
+import { coreEvents } from "./events/coreEvents";
 import { DiscordProviderModule } from "./providers/discord/DiscordProviderModule";
-import { sseService } from "./services/SseService";
-
 // Auto generated tsoa files
 import { RegisterRoutes } from "./routes";
+import { sseService } from "./services/SseService";
 import swaggerDocument from "./swagger.json";
 
 dotenv.config();

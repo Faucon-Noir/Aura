@@ -7,7 +7,6 @@ export class HelloController {
 	public async getHello(): Promise<{
 		message: string;
 	}> {
-
 		return {
 			message: "Hello from Aura 🚀",
 		};

@@ -1,27 +1,27 @@
 /* Light Fonts */
 @font-face {
-  font-family: "SansationLight";
-  src: url('./fonts/Sansation_Light.ttf') format('truetype');
-  font-weight: bold;
+	font-family: "SansationLight";
+	src: url("./fonts/Sansation_Light.ttf") format("truetype");
+	font-weight: bold;
 }
 
 @font-face {
-  font-family: "SansationLightItalic";
-  src: url('./fonts/Sansation_Light_Italic.ttf') format('truetype');
-  font-weight: bold;
+	font-family: "SansationLightItalic";
+	src: url("./fonts/Sansation_Light_Italic.ttf") format("truetype");
+	font-weight: bold;
 }
 
 /* Regular Fonts */
 @font-face {
-  font-family: "SansationRegular";
-  src: url('./fonts/Sansation_Regular.ttf') format('truetype');
-  font-weight: bold;
+	font-family: "SansationRegular";
+	src: url("./fonts/Sansation_Regular.ttf") format("truetype");
+	font-weight: bold;
 }
 
 @font-face {
-  font-family: "SansationRegularItalic";
-  src: url('./fonts/Sansation_Italic.ttf') format('truetype');
-  font-weight: bold;
+	font-family: "SansationRegularItalic";
+	src: url("./fonts/Sansation_Italic.ttf") format("truetype");
+	font-weight: bold;
 }
 
 /* ---------- Global css ---------- */

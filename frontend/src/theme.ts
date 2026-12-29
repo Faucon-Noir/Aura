@@ -1,4 +1,5 @@
 import { createTheme } from "@mui/material/styles";
+
 const theme = createTheme({
 	palette: {
 		text: {
@@ -49,12 +50,10 @@ const theme = createTheme({
 					// background: "radial-gradient(#021027, #000)",
 					background: "linear-gradient(#05265b, #000) no-repeat !important",
 				},
-				MuiCharts:{
-
-				},
+				MuiCharts: {},
 				".MuiChartsTooltip-paper": {
 					backgroundColor: "transparent !important",
-					border: "none !important"
+					border: "none !important",
 				},
 				input: {
 					border: "1px solid #fff",

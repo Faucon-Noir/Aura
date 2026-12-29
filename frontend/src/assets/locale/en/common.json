@@ -1,13 +1,13 @@
 {
-  "title": "Aura",
-  "header": {
-    "home": "Home",
-    "test": "Test"
-  },
-  "components": {
-    "error": {
-      "text": "An error occured: {{errorMsg}}"
-    },
-    "wip": "Work in progress"
-  }
+	"title": "Aura",
+	"header": {
+		"home": "Home",
+		"test": "Test"
+	},
+	"components": {
+		"error": {
+			"text": "An error occured: {{errorMsg}}"
+		},
+		"wip": "Work in progress"
+	}
 }

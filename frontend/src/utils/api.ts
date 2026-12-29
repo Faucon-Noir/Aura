@@ -1,6 +1,4 @@
-import {
-  HelloApi,
-} from "../api";
+import { HelloApi } from "../api";
 import { Configuration } from "../api/configuration";
 
 const configuration = new Configuration();

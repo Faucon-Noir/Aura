@@ -1,10 +1,10 @@
+import dotenv from "dotenv";
 import fs from "fs";
 import path from "path";
-import dotenv from "dotenv";
 
 dotenv.config();
-const apiUrl: string = process.env.API_URL || '';
-const apiPrefix: string = process.env.API_PREFIX || 'api';
+const apiUrl: string = process.env.API_URL || "";
+const apiPrefix: string = process.env.API_PREFIX || "api";
 
 const tsoaConfig = {
 	entryFile: "src/index.ts",

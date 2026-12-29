@@ -1,9 +1,9 @@
 {
-  "home": {
-    "title": "Aura",
-    "description": "Aura is a typescript template. Start modifying it to fit your needs"
-  },
-  "test": {
-    "title": "Test Page"
-  }
+	"home": {
+		"title": "Aura",
+		"description": "Aura is a typescript template. Start modifying it to fit your needs"
+	},
+	"test": {
+		"title": "Test Page"
+	}
 }

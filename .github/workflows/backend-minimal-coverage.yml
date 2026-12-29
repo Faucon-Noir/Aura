@@ -33,4 +33,3 @@ jobs:
 
       - name: Validate backend
         run: pnpm run ci:backend
-

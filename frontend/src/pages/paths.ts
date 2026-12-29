@@ -1,5 +1,5 @@
 // Public
-export const Home = '/';
+export const Home = "/";
 
 // For dev
-export const Test = '/test';
+export const Test = "/test";

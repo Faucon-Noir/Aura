@@ -1,7 +1,7 @@
-import { Readable } from "stream";
-import type { Request as ExpressRequest } from "express";
-import { Controller, Get, Produces, Request, Route, Tags } from "tsoa";
 import type { AuraEvent } from "aura-shared";
+import type { Request as ExpressRequest } from "express";
+import type { Readable } from "stream";
+import { Controller, Get, Produces, Request, Route, Tags } from "tsoa";
 import { sseService } from "../services/SseService";
 
 @Route("events")
